@@ -1,0 +1,22 @@
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\bin\Debug\atividade_notas_dos_alunos.exe.config
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\bin\Debug\atividade_notas_dos_alunos.exe
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\bin\Debug\atividade_notas_dos_alunos.pdb
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.csproj.AssemblyReference.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.csproj.SuggestedBindingRedirects.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.Form1.resources
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.Properties.Resources.resources
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.csproj.GenerateResource.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.csproj.CoreCompileInputs.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.exe
+C:\Users\bruno\OneDrive\Área de Trabalho\atividade_notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.pdb
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\bin\Debug\atividade_notas_dos_alunos.exe.config
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\bin\Debug\atividade_notas_dos_alunos.exe
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\bin\Debug\atividade_notas_dos_alunos.pdb
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.csproj.AssemblyReference.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.exe.config
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.Form1.resources
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.Properties.Resources.resources
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.csproj.GenerateResource.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.csproj.CoreCompileInputs.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.exe
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\04 - notas_dos_alunos\atividade_notas_dos_alunos\obj\Debug\atividade_notas_dos_alunos.pdb
